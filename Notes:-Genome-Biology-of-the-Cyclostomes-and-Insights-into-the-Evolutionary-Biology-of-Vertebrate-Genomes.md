@@ -1,4 +1,4 @@
-Some quick notes on the paper [Genome Biology of the Cyclostomes and Insights into the Evolutionary Biology of Vertebrate Genomes](http://icb.oxfordjournals.org/content/50/1/130.full). 
+Some notes on the paper [Genome Biology of the Cyclostomes and Insights into the Evolutionary Biology of Vertebrate Genomes](http://icb.oxfordjournals.org/content/50/1/130.full). 
 
 ## Summary
 
