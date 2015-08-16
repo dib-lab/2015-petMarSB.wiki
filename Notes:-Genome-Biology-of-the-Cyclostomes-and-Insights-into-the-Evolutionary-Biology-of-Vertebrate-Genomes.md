@@ -1,4 +1,5 @@
-Some notes on the paper [Genome Biology of the Cyclostomes and Insights into the Evolutionary Biology of Vertebrate Genomes](http://icb.oxfordjournals.org/content/50/1/130.full). 
+*Authors*: J. J. Smith1, N. R. Saha, and C. T. Amemiya
+*Paper*: http://icb.oxfordjournals.org/content/50/1/130.full
 
 ## Summary
 
