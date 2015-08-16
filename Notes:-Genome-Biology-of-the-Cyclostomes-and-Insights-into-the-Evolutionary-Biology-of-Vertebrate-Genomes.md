@@ -1,4 +1,5 @@
 *Authors*: J. J. Smith1, N. R. Saha, and C. T. Amemiya
+
 *Paper*: http://icb.oxfordjournals.org/content/50/1/130.full
 
 ## Summary
