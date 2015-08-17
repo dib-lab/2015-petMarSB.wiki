@@ -14,10 +14,13 @@ The authors present several pieces of evidence of PGR:
 
 2. **Screening with Random Element**: They use an abundant sequence called *rpt200* as a "random" genomic segment and hybridize with sperm and somatic DNA. The Southern blots showed variation in size and intensity between tissues, which is taken as an obvious marker of genomic rearrangement. They also found that a particular fragment, *Germ1*, was especially pronounced in germline DNA, and chose it for further study.
 
-3. *Germ1*: The authors describe *Germ1* in detail. It has a perfect match to a P. marinus 18S rDNA and the terminal 1136 bases of 28S, but lacks the first ~3000 bases of 28S and all the known transcribed spacers ([ref](https://en.wikipedia.org/wiki/Internal_transcribed_spacer) for me). It also has a match to a gene called ReO-6 and some non-LTR retrotransposons from teleost fish. From the paper:
+3. **Germ1**: The authors describe *Germ1* in detail. It has a perfect match to a P. marinus 18S rDNA and the terminal 1136 bases of 28S, but lacks the first ~3000 bases of 28S and all the known transcribed spacers ([ref](https://en.wikipedia.org/wiki/Internal_transcribed_spacer) for me). It also has a match to a gene called ReO-6 and some non-LTR retrotransposons from teleost fish. From the paper:
 
     ![Detail of Germ1](http://www.pnas.org/content/106/27/11212/F2.large.jpg)
 
 The authors note that spermatocytes generally don't produce ribosomes, so it's unlikely that having more copies of these sequences in the germ genome is the result of a specific amplification. The beginning of *Germ1* is very rare in soma, while the fragment as a whole is relatively common, and because the different in coverage is at the same location as the 28S alignment ends, the authors note that the region is "interesting."
 
-To back this up, they assayed only the somatically rare region, and found it to only occur on a single chromosome in soma, as opposed to its many occurrences in germline tissue. The conclusion is that, given all the evidence, it is almost certain the a whole lot of rearrangement is happening.
+    To back this up, they assayed only the somatically rare region, and found it to only occur on a single chromosome in soma, as opposed to its many occurrences in germline tissue. The conclusion is that, given all the evidence, it is almost certain the a whole lot of rearrangement is happening.
+
+4. **RT PCR**L Real time PCR shows that *Germ1* copy-number is reduced drastically over the course of development. They narrow down most of the loss to the window during transition from blastula to gastrula.
+
