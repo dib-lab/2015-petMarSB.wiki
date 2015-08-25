@@ -18,9 +18,9 @@ The authors present several pieces of evidence of PGR:
 
     ![Detail of Germ1](http://www.pnas.org/content/106/27/11212/F2.large.jpg)
 
-The authors note that spermatocytes generally don't produce ribosomes, so it's unlikely that having more copies of these sequences in the germ genome is the result of a specific amplification. The beginning of *Germ1* is very rare in soma, while the fragment as a whole is relatively common, and because the different in coverage is at the same location as the 28S alignment ends, the authors note that the region is "interesting."
+    The authors note that spermatocytes generally don't produce ribosomes, so it's unlikely that having more copies of these sequences in the germ genome is the result of a specific amplification. The beginning of *Germ1* is very rare in soma, while the fragment as a whole is relatively common, and because the different in coverage is at the same location as the 28S alignment ends, the authors note that the region is "interesting."
 
-To back this up, they assayed only the somatically rare region, and found it to only occur on a single chromosome in soma, as opposed to its many occurrences in germline tissue. The conclusion is that, given all the evidence, it is almost certain the a whole lot of rearrangement is happening.
+    To back this up, they assayed only the somatically rare region, and found it to only occur on a single chromosome in soma, as opposed to its many occurrences in germline tissue. The conclusion is that, given all the evidence, it is almost certain the a whole lot of rearrangement is happening.
 
 4. **RT PCR**L Real time PCR shows that *Germ1* copy-number is reduced drastically over the course of development. They narrow down most of the loss to the window during transition from blastula to gastrula.
 
